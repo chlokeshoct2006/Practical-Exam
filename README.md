@@ -1,20 +1,24 @@
-🔐 Express Session Authentication Project
-📌 Overview
+# 🔐 Express Session Authentication Project
 
-This project demonstrates a simple user authentication system using Node.js, Express.js, and express-session.
+## 📌 Overview
+This project demonstrates a simple **user authentication system** using **Node.js**, **Express.js**, and **express-session**.
 
 It includes:
+- Login functionality
+- Session management
+- Protected routes
+- Logout feature
 
-Login functionality
-Session management
-Protected routes
-Logout feature
-⚙️ Tech Stack
-Node.js
-Express.js
-express-session
-📁 Project Structure
-Practical Exam/
+---
+
+## ⚙️ Tech Stack
+- Node.js
+- Express.js
+- express-session
+
+---
+
+## 📁 Project Structure
 │── index.js
 │── package.json
 │── package-lock.json
